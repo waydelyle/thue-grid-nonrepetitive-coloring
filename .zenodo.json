@@ -1,0 +1,42 @@
+{
+  "title": "Exact Nonrepetitive (Thue) Coloring Thresholds for Rectangular Grids: 6-Criticality of 5 x 8, Complete 5-Colorable Boundary, and an Explicit 6-Coloring of 11 x 11",
+  "description": "Machine-verified witnesses and DRAT UNSAT refutations establishing exact nonrepetitive (Thue) vertex chromatic numbers pi(P_m square P_n) for finite rectangular grids. Key certified results: (1) complete classification of all 5-colorable full rectangles with both sides at least 4 via the sharp transitions 4 x 12 (pi = 5) vs 4 x 13 (pi = 6), 5 x 7 (pi = 5) vs 5 x 8 (pi = 6), and 6 x 6 (pi = 5, anticipated via Fertin, Raspaud, and Reed 2004 and Tao et al. 2025) vs 6 x 7 (pi = 6, lower bound anticipated via Tao et al. 2025); (2) pi(5 x 8) = 6 is the unique smallest-area full rectangle requiring 6 colors (up to transposition) and is 6-critical under all 40 single-vertex deletions and all 67 single-edge deletions (noting that 5 x 8 is not vertex-minimal among general planar graphs or arbitrary square-lattice subgraphs, since a 7-vertex pentagonal bipyramid and a DRAT-verified 39-vertex square-lattice subgraph inside Tao et al.'s 41-vertex patch also require 6 colors); and (3) an explicit, exact, unrestricted 6-coloring of the 11 x 11 square grid (q11.grid), establishing pi(11 x 11) <= 6 and hence pi(11 x 11) = 6 when combined with Tao et al.'s 6 x 7 lower bound. The infinite square-grid range remains 6 <= pi(Z^2) <= 12. Includes 53 positive grid witnesses, 2 labeled negative controls, 12 compressed CNF/cuts/DRAT proofs, and a standalone C++20 and Python verification suite. Literature note: Toole (2013), 'Repetition-free vertex colorings of grid graphs', was inaccessible and unread during literature checks.",
+  "upload_type": "dataset",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "nonrepetitive coloring",
+    "Thue chromatic number",
+    "square grids",
+    "rectangular grids",
+    "Cartesian product of paths",
+    "6-critical graph",
+    "SAT solving",
+    "DRAT proof",
+    "graph coloring"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.disc.2025.114828",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2510.11263",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.37236/9777",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
